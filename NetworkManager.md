@@ -1,8 +1,6 @@
 ## Introduction
 The NetworkManager class is the heart of EzNet. It manages all of the player connects and tracking of who owns what object. The NetworkManager is designed to be overridden though to change some core functionality based on your games needs.
 
-## API
-
 ## Constants
 Some of the constants in the NetworkManager class are meant to be changed. These all have to do with how the NetworkManager handles RPC's for its core functionality. The constants that aren't listed here should not be changed unless you want to break something.
 
