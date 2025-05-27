@@ -3,4 +3,5 @@ The networker is in-charge of creating the multiplayerpeer that Godot will be us
 
 ## API
 host() -> MultiplayerPeer - Must be overriden. Called from network manager when host is started
+
 connect_client() -> MultiplayerPeer - Must be overriden. Called from network manager when attempting to connect to a server as a client
