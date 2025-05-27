@@ -1,3 +1,5 @@
+### BROKEN IN VERSION 1.0.0 USE 1.0.1+ FROM RELEASES
+
 Welcome to EzNet! Lets get you started using it quickly with a super simple project called Move Cube!
 
 First make a new Godot 4.0+ project. Then choose a 3D scene and save it under whatever name you like.
