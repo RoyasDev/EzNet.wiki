@@ -35,7 +35,7 @@ on_server_started #Emitted when the server has started up or when the client suc
 
 on_tick(tick_number : int) #Emitted every network tick
 ```
-### Public Functions
+## Public Functions
 public functions are functions that are expected to be called from outside the NetworkManager class
 ```GDScript
 _create_server() #Called to start hosting a server using the current Networker
