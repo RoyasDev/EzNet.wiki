@@ -1,5 +1,5 @@
 ## Introduction
-The NetworkManager class is the heart of EzNet. It manages all of the player connects and tracking of who owns what object. The NetworkManager is designed to be overridden though to change some core functionality based on your games needs.
+The NetworkManager class is the heart of EzNet. It manages all of the player connects and tracking of who owns what object. The NetworkManager is designed to be overridden though to change some core functionality based on your games needs. If the NetworkManager is autoloaded the name cannot conflict with an existing class.
 
 **Must be loaded into the scene before the NetworkObjects so that they can get the NetworkManager @onready by default. They will also need the path to where the NetworkManager is loaded**
 
