@@ -1,6 +1,8 @@
 ## Introduction
 The NetworkObject class manages all of the specific logic for a object that sync across the network. This class is meant to be overridden just like the NetworkManager class. If you are overriding the NetworkObject class you need to call super() in ready to make it function as expected.
 
+**The NetworkObject tries to automatically grab reference to the NetworkManager @onready make sure the path is correct in the inspector. It has the /root/ added to the start of the path by default**
+
 ## Exported Variables
 ```GDScript
 network_manager_name # This is the path to the NetworkManager class that is relative to the /root/ 
