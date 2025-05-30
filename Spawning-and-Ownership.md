@@ -128,6 +128,54 @@ Set the texture on the Sprite2D to be the ball you selected and scale it to be t
 
 ![image](https://github.com/user-attachments/assets/60d2a696-ec77-44d4-88dd-d7c29b665a97)
 
+Now turn our ball into a scene and delete it from the level
 
+![image](https://github.com/user-attachments/assets/e633c9e8-7576-4394-b094-bb22e04231ff)
+
+Last thing we have to do before we get into the actual coding part is to make the ball pit itself. To do that we will make three StaticBody2Ds, with a Sprite2D and a CollisionShape2D underneath them
+
+![image](https://github.com/user-attachments/assets/4282e9c0-2a43-4fdb-b0a2-fb9de3df8ab7)
+
+Set all of the Sprite2D's Texture to a CanvasTexture
+
+![image](https://github.com/user-attachments/assets/94bf3126-d378-4e2c-9585-bf670eec009c)
+
+Then set all of the CollisionShape2D's Shapes to be a new RectangleShape2D
+
+![image](https://github.com/user-attachments/assets/dc0c846f-85ad-452c-950e-68d74e973584)
+
+Rename the first StaticBody2D to Left, the second to Right and the last one to Bottom
+
+![image](https://github.com/user-attachments/assets/00834425-f906-4173-ac40-e45f961541cd)
+
+The Sprite2D under the Left StaticBody2D set its position to x: 8.0 y: 324.0 and its scale to x: 16.0 y: 648.0
+
+![image](https://github.com/user-attachments/assets/755cc635-b484-48c1-b8d0-7394ab9b3b00)
+
+Set the Left's CollisionShape2D's Size to x: 15.0 y: 648.0 and its position to x: 8.0 y: 324.0
+
+![image](https://github.com/user-attachments/assets/53cffea8-5c8c-4022-8dd9-f651a3804c14)
+
+Set the Rights Sprite2D's Position to x: 1144.0 y: 324.0 and Scale to x: 16.0 y: 648.0
+
+![image](https://github.com/user-attachments/assets/61125ce3-a225-48d0-9eec-aa9d102a7cd6)
+
+Set the Rights CollisionShape2D's Size to x: 15.0 y: 648.0 and its Position to x: 1144.0 y: 324.0
+
+![image](https://github.com/user-attachments/assets/03c8f8b6-5f9e-49f4-a25a-d589cceac73a)
+
+Set the Bottom's Sprite2D's Position to x: 576.0 y: 640.0 and its Scale to x: 1120.0 y: 16.0
+
+![image](https://github.com/user-attachments/assets/5b84179e-d10a-4dd2-9ef2-f6609aaa48c7)
+
+And finally set the Bottom's CollisionShape2D's Position to x: 576.0 y: 640.0 and its Size to x: 1120.0 y: 16.0
+
+![image](https://github.com/user-attachments/assets/7ff6b0e0-0808-4aa5-b285-c66d9edd2e3d)
+
+And finally drag the UI to be below all of the static bodies. I used a CanvasTexture, because I was lazy and didn't want to make a proper white square texture myself. But this causes the issue of the textures rendering over the UI
+
+![image](https://github.com/user-attachments/assets/b2d2867e-1b72-492f-a792-02ccea7f7c54)
+
+Now that we are done all of our prep work we can finally move on to coding our ball_pit_network_manager.gd and our spawner_network.gd to tie this all together!!
 
 
