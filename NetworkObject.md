@@ -12,7 +12,7 @@ set_server_to_owner_on_disconnect : bool # If this is set to true the object is 
 
 ## Variables
 ```GDScript
-owner_id : int # The id of the network client that owns this object. 1 is the server
+owner_id : int # The id of the network client that owns this object. 1 is the server. Automatically set to the client that requested the spawn of this object. Unless otherwise specified on the server
 
 object_id : int # The unique id of the NetworkObject. If set to -1 it is not initialized
 
