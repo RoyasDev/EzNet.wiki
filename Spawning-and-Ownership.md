@@ -179,3 +179,9 @@ And finally drag the UI to be below all of the static bodies. I used a CanvasTex
 Now that we are done all of our prep work we can finally move on to coding our ball_pit_network_manager.gd and our spawner_network.gd to tie this all together!!
 
 
+
+
+![Server Spawner](https://github.com/user-attachments/assets/63575142-7687-46db-8663-4f9895d38a8e)
+
+
+![Client Spawner](https://github.com/user-attachments/assets/4af228ae-5186-403f-bacb-b76b11f68abb)
